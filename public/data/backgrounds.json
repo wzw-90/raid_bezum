@@ -1,0 +1,320 @@
+[
+  {
+    "id": "classic-parchment",
+    "name": "Пергамент (классика)",
+    "image": "/assets/bg-parchment.jpg",
+    "isClassic": true
+  },
+  {
+    "id": "-30243679_296894199",
+    "name": "Комната #1",
+    "image": "/backgrounds/-30243679_296894199.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894204",
+    "name": "Комната #2",
+    "image": "/backgrounds/-30243679_296894204.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894208",
+    "name": "Комната #3",
+    "image": "/backgrounds/-30243679_296894208.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894211",
+    "name": "Комната #4",
+    "image": "/backgrounds/-30243679_296894211.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894216",
+    "name": "Комната #5",
+    "image": "/backgrounds/-30243679_296894216.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894219",
+    "name": "Комната #6",
+    "image": "/backgrounds/-30243679_296894219.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894223",
+    "name": "Комната #7",
+    "image": "/backgrounds/-30243679_296894223.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894226",
+    "name": "Комната #8",
+    "image": "/backgrounds/-30243679_296894226.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894231",
+    "name": "Комната #9",
+    "image": "/backgrounds/-30243679_296894231.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894236",
+    "name": "Комната #10",
+    "image": "/backgrounds/-30243679_296894236.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894241",
+    "name": "Комната #11",
+    "image": "/backgrounds/-30243679_296894241.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894244",
+    "name": "Комната #12",
+    "image": "/backgrounds/-30243679_296894244.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894248",
+    "name": "Комната #13",
+    "image": "/backgrounds/-30243679_296894248.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894251",
+    "name": "Комната #14",
+    "image": "/backgrounds/-30243679_296894251.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894259",
+    "name": "Комната #15",
+    "image": "/backgrounds/-30243679_296894259.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894266",
+    "name": "Комната #16",
+    "image": "/backgrounds/-30243679_296894266.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894271",
+    "name": "Комната #17",
+    "image": "/backgrounds/-30243679_296894271.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894278",
+    "name": "Комната #18",
+    "image": "/backgrounds/-30243679_296894278.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894284",
+    "name": "Комната #19",
+    "image": "/backgrounds/-30243679_296894284.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894292",
+    "name": "Комната #20",
+    "image": "/backgrounds/-30243679_296894292.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894298",
+    "name": "Комната #21",
+    "image": "/backgrounds/-30243679_296894298.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894300",
+    "name": "Комната #22",
+    "image": "/backgrounds/-30243679_296894300.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894308",
+    "name": "Комната #23",
+    "image": "/backgrounds/-30243679_296894308.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894313",
+    "name": "Комната #24",
+    "image": "/backgrounds/-30243679_296894313.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894316",
+    "name": "Комната #25",
+    "image": "/backgrounds/-30243679_296894316.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894320",
+    "name": "Комната #26",
+    "image": "/backgrounds/-30243679_296894320.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894327",
+    "name": "Комната #27",
+    "image": "/backgrounds/-30243679_296894327.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894331",
+    "name": "Комната #28",
+    "image": "/backgrounds/-30243679_296894331.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894335",
+    "name": "Комната #29",
+    "image": "/backgrounds/-30243679_296894335.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894336",
+    "name": "Комната #30",
+    "image": "/backgrounds/-30243679_296894336.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894342",
+    "name": "Комната #31",
+    "image": "/backgrounds/-30243679_296894342.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_296894346",
+    "name": "Комната #32",
+    "image": "/backgrounds/-30243679_296894346.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_298694539",
+    "name": "Комната #33",
+    "image": "/backgrounds/-30243679_298694539.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_298694545",
+    "name": "Комната #34",
+    "image": "/backgrounds/-30243679_298694545.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_298694548",
+    "name": "Комната #35",
+    "image": "/backgrounds/-30243679_298694548.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_298694551",
+    "name": "Комната #36",
+    "image": "/backgrounds/-30243679_298694551.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_306316250",
+    "name": "Комната #37",
+    "image": "/backgrounds/-30243679_306316250.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_306316251",
+    "name": "Комната #38",
+    "image": "/backgrounds/-30243679_306316251.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_306316252",
+    "name": "Комната #39",
+    "image": "/backgrounds/-30243679_306316252.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_309205354",
+    "name": "Комната #40",
+    "image": "/backgrounds/-30243679_309205354.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_309205372",
+    "name": "Комната #41",
+    "image": "/backgrounds/-30243679_309205372.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_309205401",
+    "name": "Комната #42",
+    "image": "/backgrounds/-30243679_309205401.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_309629526",
+    "name": "Комната #43",
+    "image": "/backgrounds/-30243679_309629526.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_314246448",
+    "name": "Комната #44",
+    "image": "/backgrounds/-30243679_314246448.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_314246449",
+    "name": "Комната #45",
+    "image": "/backgrounds/-30243679_314246449.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_314246451",
+    "name": "Комната #46",
+    "image": "/backgrounds/-30243679_314246451.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_314246453",
+    "name": "Комната #47",
+    "image": "/backgrounds/-30243679_314246453.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_314246456",
+    "name": "Комната #48",
+    "image": "/backgrounds/-30243679_314246456.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_314246458",
+    "name": "Комната #49",
+    "image": "/backgrounds/-30243679_314246458.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_316916170",
+    "name": "Комната #50",
+    "image": "/backgrounds/-30243679_316916170.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_316916177",
+    "name": "Комната #51",
+    "image": "/backgrounds/-30243679_316916177.jpg",
+    "isClassic": false
+  },
+  {
+    "id": "-30243679_316916196",
+    "name": "Комната #52",
+    "image": "/backgrounds/-30243679_316916196.jpg",
+    "isClassic": false
+  }
+]

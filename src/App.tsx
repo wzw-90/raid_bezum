@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { getDefaultBossLayout, renderPoster } from './posterRenderer';
 import {
+  BackgroundItem,
   BossItem,
   FORMAT_DIMENSIONS,
   PosterFormat,
@@ -36,8 +37,10 @@ function loadImage(src: string): Promise<HTMLImageElement> {
 
 export function App() {
   const [bosses, setBosses] = useState<BossItem[]>([]);
+  const [backgrounds, setBackgrounds] = useState<BackgroundItem[]>([]);
+  const [selectedBgId, setSelectedBgId] = useState<string>('classic-parchment');
   const [search, setSearch] = useState('');
-  const [activeTab, setActiveTab] = useState<'bosses' | 'text'>('bosses');
+  const [activeTab, setActiveTab] = useState<'bosses' | 'backgrounds' | 'text'>('bosses');
   const [format, setFormat] = useState<PosterFormat>('landscape');
   const [selectedBosses, setSelectedBosses] = useState<SelectedBoss[]>([]);
   const [activeBossId, setActiveBossId] = useState<string | null>(null);
@@ -47,6 +50,7 @@ export function App() {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const parchmentRef = useRef<HTMLImageElement | null>(null);
   const tornPaperRef = useRef<HTMLImageElement | null>(null);
+  const bgImagesRef = useRef<Map<string, HTMLImageElement>>(new Map());
   const bossImagesRef = useRef<Map<string, HTMLImageElement>>(new Map());
   const [renderTick, setRenderTick] = useState(0);
 
@@ -77,8 +81,16 @@ export function App() {
       })
       .catch((err) => console.error('Failed to load bosses.json', err));
 
+    fetch(resolveAsset('data/backgrounds.json'))
+      .then((r) => r.json())
+      .then((list: BackgroundItem[]) => {
+        setBackgrounds(list);
+      })
+      .catch((err) => console.error('Failed to load backgrounds.json', err));
+
     loadImage(resolveAsset('assets/bg-parchment.jpg')).then((img) => {
       parchmentRef.current = img;
+      bgImagesRef.current.set('classic-parchment', img);
       setRenderTick((t) => t + 1);
     });
     loadImage(resolveAsset('assets/torn-paper.png')).then((img) => {
@@ -86,6 +98,27 @@ export function App() {
       setRenderTick((t) => t + 1);
     });
   }, []);
+
+  // Load active background image when changed
+  useEffect(() => {
+    const bgItem = backgrounds.find((b) => b.id === selectedBgId);
+    if (!bgItem) return;
+    if (bgImagesRef.current.has(bgItem.id)) {
+      parchmentRef.current = bgImagesRef.current.get(bgItem.id)!;
+      setRenderTick((t) => t + 1);
+      return;
+    }
+    let cancelled = false;
+    loadImage(resolveAsset(bgItem.image)).then((img) => {
+      if (cancelled) return;
+      bgImagesRef.current.set(bgItem.id, img);
+      parchmentRef.current = img;
+      setRenderTick((t) => t + 1);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [selectedBgId, backgrounds]);
 
   // Load images for selected bosses
   useEffect(() => {
@@ -294,13 +327,35 @@ export function App() {
     dragRef.current = null;
   };
 
+  const handleCustomBackground = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      const dataUrl = reader.result as string;
+      const customId = `custom-${Date.now()}`;
+      const customItem: BackgroundItem = {
+        id: customId,
+        name: file.name.replace(/\.[^.]+$/, ''),
+        image: dataUrl,
+      };
+      loadImage(dataUrl).then((img) => {
+        bgImagesRef.current.set(customId, img);
+        setBackgrounds((prev) => [customItem, ...prev]);
+        setSelectedBgId(customId);
+      });
+    };
+    reader.readAsDataURL(file);
+    e.target.value = '';
+  };
+
   return (
     <div className="app-shell">
       <aside className="sidebar">
         <div className="sidebar-header">
           <div>
             <h1 className="brand-title">БЕЗУМИЕ — РЕЙДЫ</h1>
-            <div className="brand-sub">База буйных: {bosses.length} шт.</div>
+            <div className="brand-sub">Буйных: {bosses.length} • Фонов: {backgrounds.length}</div>
           </div>
           {selectedBosses.length > 0 && (
             <button
@@ -323,10 +378,16 @@ export function App() {
             Буйные ({selectedBosses.length})
           </button>
           <button
+            className={`tab-btn ${activeTab === 'backgrounds' ? 'active' : ''}`}
+            onClick={() => setActiveTab('backgrounds')}
+          >
+            Фон ({backgrounds.length})
+          </button>
+          <button
             className={`tab-btn ${activeTab === 'text' ? 'active' : ''}`}
             onClick={() => setActiveTab('text')}
           >
-            Текст и стиль
+            Текст
           </button>
         </div>
 
@@ -428,6 +489,43 @@ export function App() {
                         loading="lazy"
                       />
                       <span className="boss-name">{boss.name}</span>
+                    </button>
+                  );
+                })}
+              </div>
+            </>
+          ) : activeTab === 'backgrounds' ? (
+            <>
+              <div className="field-header">
+                <label style={{ fontSize: 11, color: '#9f927e', fontWeight: 700 }}>
+                  КОМНАТЫ И ФОНЫ ({backgrounds.length})
+                </label>
+                <label className="mini-btn" style={{ cursor: 'pointer' }}>
+                  + Свой фон
+                  <input
+                    type="file"
+                    accept="image/*"
+                    style={{ display: 'none' }}
+                    onChange={handleCustomBackground}
+                  />
+                </label>
+              </div>
+              <div className="bg-grid">
+                {backgrounds.map((bg) => {
+                  const isChecked = selectedBgId === bg.id;
+                  const thumbSrc = bg.image.startsWith('data:')
+                    ? bg.image
+                    : resolveAsset(bg.image);
+                  return (
+                    <button
+                      key={bg.id}
+                      type="button"
+                      className={`bg-card ${isChecked ? 'checked' : ''}`}
+                      onClick={() => setSelectedBgId(bg.id)}
+                    >
+                      <span className="boss-check">{isChecked ? '✓' : ''}</span>
+                      <img className="bg-thumb" src={thumbSrc} alt={bg.name} loading="lazy" />
+                      <span className="bg-name">{bg.name}</span>
                     </button>
                   );
                 })}

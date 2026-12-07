@@ -70,7 +70,7 @@ body,
 
 .tabs {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   border-bottom: 1px solid var(--border);
   background: #14110f;
 }
@@ -298,6 +298,55 @@ body,
   font-weight: 600;
   line-height: 1.25;
   word-break: break-word;
+}
+
+/* Background picker grid */
+.bg-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.bg-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 6px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+  color: var(--text-main);
+  text-align: left;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.bg-card:hover {
+  background: var(--bg-card-hover);
+  border-color: #584c3f;
+}
+
+.bg-card.checked {
+  border-color: var(--accent-gold);
+  background: rgba(240, 201, 92, 0.1);
+}
+
+.bg-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 6px;
+  background: #12100e;
+}
+
+.bg-name {
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 /* Main workspace */

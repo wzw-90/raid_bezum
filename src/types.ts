@@ -7,6 +7,13 @@ export interface BossItem {
   vkUrl: string;
 }
 
+export interface BackgroundItem {
+  id: string;
+  name: string;
+  image: string;
+  isClassic?: boolean;
+}
+
 export type PosterFormat = 'landscape' | 'portrait';
 
 export interface SelectedBoss {

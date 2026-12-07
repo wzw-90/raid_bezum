@@ -1,0 +1,9 @@
+node_modules/
+dist/
+src-desktop/target/
+scripts/raw_bosses/
+scripts/test_cutout.png
+BezumieRaidPoster.exe
+*.WebView2/
+.DS_Store
+Thumbs.db

@@ -281,7 +281,8 @@ body,
   color: #14110f;
 }
 
-.boss-card.checked .boss-check {
+.boss-card.checked .boss-check,
+.bg-card.checked .boss-check {
   background: var(--accent-gold);
   border-color: var(--accent-gold);
 }

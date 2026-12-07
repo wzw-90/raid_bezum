@@ -6,6 +6,42 @@
     "isClassic": true
   },
   {
+    "id": "neutral-ash-concrete",
+    "name": "Пепельный бетон",
+    "image": "/backgrounds/neutral-ash-concrete.jpg",
+    "isClassic": true
+  },
+  {
+    "id": "neutral-dark-slate",
+    "name": "Тёмный сланец",
+    "image": "/backgrounds/neutral-dark-slate.jpg",
+    "isClassic": true
+  },
+  {
+    "id": "neutral-blood-parchment",
+    "name": "Кровавый пергамент",
+    "image": "/backgrounds/neutral-blood-parchment.jpg",
+    "isClassic": true
+  },
+  {
+    "id": "neutral-moss-crypt",
+    "name": "Сырой склеп",
+    "image": "/backgrounds/neutral-moss-crypt.jpg",
+    "isClassic": true
+  },
+  {
+    "id": "neutral-charred-stone",
+    "name": "Обгорелый камень",
+    "image": "/backgrounds/neutral-charred-stone.jpg",
+    "isClassic": true
+  },
+  {
+    "id": "neutral-rusted-iron",
+    "name": "Ржавый металл",
+    "image": "/backgrounds/neutral-rusted-iron.jpg",
+    "isClassic": true
+  },
+  {
     "id": "-30243679_296894199",
     "name": "Комната #1",
     "image": "/backgrounds/-30243679_296894199.jpg",

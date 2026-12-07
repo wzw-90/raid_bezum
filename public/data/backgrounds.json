@@ -6,39 +6,27 @@
     "isClassic": true
   },
   {
-    "id": "neutral-ash-concrete",
-    "name": "Пепельный бетон",
-    "image": "/backgrounds/neutral-ash-concrete.jpg",
+    "id": "style-cold-fog",
+    "name": "Холодный туман",
+    "image": "/backgrounds/style-cold-fog.jpg",
     "isClassic": true
   },
   {
-    "id": "neutral-dark-slate",
-    "name": "Тёмный сланец",
-    "image": "/backgrounds/neutral-dark-slate.jpg",
+    "id": "style-crimson-sepia",
+    "name": "Багровый пергамент",
+    "image": "/backgrounds/style-crimson-sepia.jpg",
     "isClassic": true
   },
   {
-    "id": "neutral-blood-parchment",
-    "name": "Кровавый пергамент",
-    "image": "/backgrounds/neutral-blood-parchment.jpg",
+    "id": "style-night-ash",
+    "name": "Ночной гранж",
+    "image": "/backgrounds/style-night-ash.jpg",
     "isClassic": true
   },
   {
-    "id": "neutral-moss-crypt",
-    "name": "Сырой склеп",
-    "image": "/backgrounds/neutral-moss-crypt.jpg",
-    "isClassic": true
-  },
-  {
-    "id": "neutral-charred-stone",
-    "name": "Обгорелый камень",
-    "image": "/backgrounds/neutral-charred-stone.jpg",
-    "isClassic": true
-  },
-  {
-    "id": "neutral-rusted-iron",
-    "name": "Ржавый металл",
-    "image": "/backgrounds/neutral-rusted-iron.jpg",
+    "id": "style-olive-crypt",
+    "name": "Мрачный оливковый",
+    "image": "/backgrounds/style-olive-crypt.jpg",
     "isClassic": true
   },
   {

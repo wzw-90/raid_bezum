@@ -89,7 +89,7 @@ def process_bosses(bosses: list[dict], session) -> None:
         pid = item["id"]
         out_file = BOSSES_OUT_DIR / f"{pid}.png"
 
-        if not out_file.exists():
+        if True:
             with Image.open(item["raw_file"]).convert("RGBA") as im:
                 cut = remove(im, session=session)
 
@@ -136,7 +136,7 @@ def process_bosses(bosses: list[dict], session) -> None:
 def main():
     bosses = json.loads(RAW_MANIFEST.read_text(encoding="utf-8"))
     build_clean_parchment(bosses)
-    session = new_session("u2net")
+    session = new_session("isnet-general-use")
     build_torn_paper(session)
     process_bosses(bosses, session)
 

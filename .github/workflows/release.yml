@@ -1,0 +1,52 @@
+name: Build & Release Windows EXE
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install frontend dependencies & build
+        run: |
+          npm ci
+          npm run build
+
+      - name: Setup Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Rust cache
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src-desktop
+
+      - name: Build Windows EXE
+        working-directory: src-desktop
+        run: cargo build --release
+
+      - name: Prepare release asset
+        shell: pwsh
+        run: Copy-Item src-desktop/target/release/raid_bezum_poster.exe BezumieRaidPoster.exe -Force
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.ref_type == 'tag' && github.ref_name || format('v1.0.{0}', github.run_number) }}
+          name: Безумие — Генератор постеров (${{ github.ref_type == 'tag' && github.ref_name || format('v1.0.{0}', github.run_number) }})
+          files: BezumieRaidPoster.exe
+          generate_release_notes: true
